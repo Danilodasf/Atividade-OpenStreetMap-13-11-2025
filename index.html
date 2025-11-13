@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mapa Bloco I - UniRV</title>
+    <!-- Leaflet CSS via CDN -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <style>
+      html, body, #map {
+        height: 100%;
+        margin: 0;
+      }
+      /* Opcional: melhora o contraste em torno do mapa */
+      body { background: #f7f7f7; }
+    </style>
+  </head>
+  <body>
+    <div id="map" aria-label="Mapa do campus principal da Universidade de Rio Verde"></div>
+
+    <!-- Leaflet JS via CDN -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <!-- Lógica do mapa -->
+    <script src="./map.js"></script>
+  </body>
+  </html>
